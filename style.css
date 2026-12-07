@@ -1,0 +1,47 @@
+/* KitchAIn site: light-theme tokens from src/theme/tokens.ts. Fonts are
+   self-hosted (no Google Fonts request, so visitors' IPs aren't sent to Google). */
+@font-face { font-family: 'Gabarito'; font-weight: 700; font-display: swap;
+  src: url('fonts/Gabarito_700Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Schibsted Grotesk'; font-weight: 400; font-display: swap;
+  src: url('fonts/SchibstedGrotesk_400Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Schibsted Grotesk'; font-weight: 600; font-display: swap;
+  src: url('fonts/SchibstedGrotesk_600SemiBold.ttf') format('truetype'); }
+
+:root {
+  --surface: #F4EEE6;      /* app background */
+  --card: #FCFAF6;         /* cards */
+  --ink: #241E19;          /* text */
+  --muted: #5B5048;        /* textSecondary */
+  --line: #E4DACC;         /* secondaryContainer */
+  --red: #C6432B;          /* primary: fills only */
+  --red-text: #A8371F;     /* primaryText: links, 5.6:1 */
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 16px;
+  font-family: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 17px; line-height: 1.6; color: var(--ink); background: var(--surface);
+}
+main { max-width: 700px; margin: 0 auto; padding: 40px 0 72px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand img { width: 44px; height: 44px; border-radius: 12px; }
+.brand span { font-family: 'Gabarito', sans-serif; font-weight: 700; font-size: 24px; }
+h1, h2, h3 { font-family: 'Gabarito', sans-serif; font-weight: 700; line-height: 1.2; }
+h1 { font-size: 34px; margin: 32px 0 8px; }
+h2 { font-size: 23px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 24px 0 4px; }
+p, li { margin: 8px 0; }
+ul, ol { padding-left: 24px; }
+a { color: var(--red-text); text-underline-offset: 2px; }
+.muted { color: var(--muted); font-size: 15px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px 22px; margin: 20px 0; }
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+nav.links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); }
